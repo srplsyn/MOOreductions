@@ -218,6 +218,15 @@ Y_N), `YN_MISSING_IDEAL=[i,…]` (Y_N misses the optimum of objective i),
 `ZERO_RANGE_YN=[i,…]` (normalized measures are NaN), `LADDER_VIOLATION`
 (ε̄_i > ε_i).
 
+## Citation
+
+If you use this code, please cite the paper:
+
+> *(reference to be added)*
+
+```bibtex
+% (BibTeX entry to be added)
+```
 ## Use of AI tools
 
 This code was written with the assistance of Claude (Anthropic), working from the  authors' original implementations and specifications:  the implementation of the reduction methods, the error
