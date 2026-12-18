@@ -79,8 +79,8 @@ julia run.jl one mokp MOKP/MOKP_p-5_n-50_1.txt 3 proj_diag MOKP/MOKP_p-5_n-50_1_
 
 `<kind>` is `mokp`, `moap` or `ilp`; `method` is one of the four below
 (default `dcos`). The script prints Γ, the size of the reduced nondominated
-set and its solve time, then, per objective i, `range_X(c^i)`, ε_i and ε̄_i
-(raw and divided by `range_X(c^i)`). With the reference file it also prints
+set and its solve time, then, per objective i, `range_X(c_i)`, ε_i and ε̄_i
+(raw and divided by `range_X(c_i)`). With the reference file it also prints
 ε^real_i, the range ratios, the cardinality ratio, the additive ε-indicator
 (raw and normalized) and the normalized coverage error. Nothing is written to
 disk.
@@ -123,7 +123,7 @@ exactly by MIP) and 𝓡 the representative set:
 | cardinality ratio | number of nondominated images of 𝓡 / \|Y_N\| | Y_N |
 
 A loss is positive when the representative is worse. In the paper, ε_i, ε̄_i
-and ε^real_i are reported relative to `r_i = range_X(c^i)`.
+and ε^real_i are reported relative to `r_i = range_X(c_i)`.
 
 ## Reproducing the experiments
 
