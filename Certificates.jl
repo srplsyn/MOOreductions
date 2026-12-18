@@ -2,14 +2,14 @@
 Certificates.jl  --  error certificates, realized error and coverage for a
 given Gamma.
 
-For each original objective i, c^i = cbar^i + ctilde^i, where the redundant
-component cbar^i is the projection of c^i onto cone{rows of G} (G = Gamma C) and
-the essential component ctilde^i = c^i - cbar^i is the residual of that
-projection.  sigma * ctilde^i is its min-convention form.
+For each original objective i, c_i = cbar_i + ctilde_i, where the redundant
+component cbar^i is the projection of c_i onto cone{rows of G} (G = Gamma C) and
+the essential component ctilde_i = c_i - cbar_i is the residual of that
+projection.  sigma * ctilde_i is its min-convention form.
 With R the representative set returned by the exact reduced solve:
 
-  eps_i        = range_X(ctilde^i)                                          a priori
-  epsbar_i     = max_{x' in R} sigma ctilde^i'x' - min_{x in X} sigma ctilde^i'x  a posteriori
+  eps_i        = range_X(ctilde_i)                                          a priori
+  epsbar_i     = max_{x' in R} sigma ctilde_i'x' - min_{x in X} sigma ctilde_i'x  a posteriori
 
 and   eps_bar <= eps   holds per objective by construction (R is a subset of
 X).  The realized error, computed from the exact Y_N, is in `realized_errors`.
@@ -34,8 +34,8 @@ per reduced nondominated point).
 
 Returns one NamedTuple per original objective i with fields
 `i, lambda, norm_ctilde, d_cos, delta, range_c, eps, eps_bar`, where
-`norm_ctilde = ||ctilde^i||`, `d_cos = 1 - ||cbar||/||c^i||` and
-`delta = 1 - range_X(cbar)/range_X(c^i)`.
+`norm_ctilde = ||ctilde_i||`, `d_cos = 1 - ||cbar_i||/||c_i||` and
+`delta = 1 - range_X(cbar)/range_X(c_i)`.
 """
 function certificates(base::AbstractMOProblem, Γ::Matrix{Float64},
                       Xrep::Vector{Vector{Float64}};
