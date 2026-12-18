@@ -113,7 +113,7 @@ exactly by MIP) and 𝓡 the representative set:
 
 | quantity | definition | needs |
 |---|---|---|
-| ε_i | `range_X(c̃^i)` | Γ and X only (a priori) |
+| ε_i | `range_X(c̃_i)` | Γ and X only (a priori) |
 | ε̄_i | `max_{x∈𝓡} σc̃_i·x − min_{x∈X} σc̃_i·x` ≤ ε_i | the reduced solve (a posteriori) |
 | ε^real_i | `max_{y∈Y_N} min_{x∈𝓡} σ(c_i x − y_i)` | Y_N |
 | I⁺ | `max_{y∈Y_N} min_{x∈𝓡} max_i σ(c_i x − y_i)`, the additive ε-indicator | Y_N |
