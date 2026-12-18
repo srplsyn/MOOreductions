@@ -20,7 +20,7 @@ with sigma = -1 when C is maximized and sigma = +1 when it is minimized.
     MOKP and MOAP and fails on ILP.
   * OPTIMIZATION is always a minimization of sigma*C.  x' is weakly better
     than x iff sigma*Cx' <= sigma*Cx, and the loss of x' relative to x in
-    objective i is sigma*(c^i x' - c^i x).
+    objective i is sigma*(c_i x' - c_i x).
   * RANGE is sign-free: range_X is a seminorm, so range_X(sigma*ctilde) = range_X(ctilde).
 =#
 
